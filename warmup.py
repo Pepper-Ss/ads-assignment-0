@@ -36,7 +36,3 @@ class BankAccount:
         """Return the current balance."""
         return self.balance
 
-    def get_balance(self) -> float:
-        """Return the current balance."""
-        # TODO (Commit 3): Return balance
-        pass
